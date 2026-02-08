@@ -2,7 +2,8 @@
 
 # Quad Series
 
-This repository contains a set of functions (`QuadA`, `QuadB`, `QuadC`, `QuadD`, and `QuadE`) that print rectangles of given dimensions.  
+This repository contains a set of functions (`QuadA`, `QuadB`, `QuadC`, `QuadD`, and `QuadE`) that print rectangles of given dimensions.
+
 Each function draws the rectangle using a distinct pattern of characters.
 
 ---
